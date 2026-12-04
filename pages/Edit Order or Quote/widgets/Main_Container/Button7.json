@@ -1,12 +1,16 @@
 {
   "animateLoading": true,
-  "borderRadius": "1.5rem",
-  "bottomRow": 175,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 177,
   "boxShadow": "none",
   "buttonColor": "#0061a6",
   "buttonVariant": "SECONDARY",
   "disabledWhenInvalid": false,
-  "dynamicBindingPathList": [],
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
   "dynamicTriggerPathList": [
     {
       "key": "onClick"
@@ -27,8 +31,8 @@
   "mobileTopRow": 168,
   "needsErrorInfo": false,
   "onClick": "{{navigateTo(`https://service-line.co.uk/wp-admin/admin-ajax.php?action=generate_wpo_wcpdf&document_type=invoice&order_ids=${Retrieve_an_order.data.id}&access_key=${Retrieve_an_order.data.order_key}`, {}, 'NEW_WINDOW');}}",
-  "originalBottomRow": 175,
-  "originalTopRow": 166,
+  "originalBottomRow": 173,
+  "originalTopRow": 164,
   "parentColumnSpace": 30.25,
   "parentId": "op43a4znbo",
   "parentRowSpace": 10,
@@ -39,7 +43,7 @@
   "responsiveBehavior": "hug",
   "rightColumn": 8,
   "text": "Download",
-  "topRow": 166,
+  "topRow": 168,
   "type": "BUTTON_WIDGET",
   "version": 1,
   "widgetId": "rbhxcs0iww",

@@ -35,7 +35,7 @@
     "dynamicBindingPathList": [],
     "name": "Retrieve_shipping_methods",
     "pageId": "Edit Order or Quote",
-    "runBehaviour": "MANUAL",
+    "runBehaviour": "AUTOMATIC",
     "userSetOnLoad": false
   }
 }

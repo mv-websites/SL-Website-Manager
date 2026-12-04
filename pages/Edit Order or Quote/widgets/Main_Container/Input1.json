@@ -1,0 +1,75 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "autoFocus": false,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 153,
+  "boxShadow": "none",
+  "defaultText": "{{Retrieve_an_order.data.shipping_lines[0].total}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultText"
+    },
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "iconAlign": "left",
+  "inputType": "NUMBER",
+  "isDisabled": "{{List1.listData.length > 0? false : true}}",
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": "{{Project_Totals.isSwitchedOn}}",
+  "key": "gq6m25fe14",
+  "label": "£",
+  "labelAlignment": "right",
+  "labelPosition": "Left",
+  "labelStyle": "BOLD",
+  "labelTextColor": "#18181b",
+  "labelTextSize": "1.25rem",
+  "labelWidth": "1",
+  "leftColumn": 54,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 155,
+  "mobileLeftColumn": 20,
+  "mobileRightColumn": 40,
+  "mobileTopRow": 148,
+  "needsErrorInfo": false,
+  "originalBottomRow": 153,
+  "originalTopRow": 149,
+  "parentColumnSpace": 30.25,
+  "parentId": "op43a4znbo",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "resetOnSubmit": true,
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "shouldAllowAutofill": false,
+  "showStepArrows": false,
+  "topRow": 149,
+  "type": "INPUT_WIDGET_V2",
+  "version": 2,
+  "widgetId": "lb6kewl566",
+  "widgetName": "Input1"
+}
